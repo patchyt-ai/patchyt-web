@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  
+  <defs>
+    <pattern id="paperGrain" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#F6F3EC"></rect>
+      <circle cx="1" cy="1" r="0.3" fill="#0E0F0B" opacity="0.04"></circle>
+    </pattern>
+  </defs>
+  <rect width="480" height="320" fill="url(#paperGrain)"></rect>
+
+  
+  <g stroke="#0E0F0B" stroke-width="1.25" fill="none" opacity="0.8">
+    <path d="M 80 80 Q 160 60 240 100"></path>
+    <path d="M 240 100 Q 320 80 400 120" stroke-dasharray="3 3"></path>
+    <path d="M 80 80 Q 120 160 160 220"></path>
+    <path d="M 160 220 Q 240 200 320 240"></path>
+    <path d="M 240 100 Q 240 170 320 240"></path>
+    <path d="M 320 240 Q 380 200 400 120"></path>
+    <path d="M 160 220 Q 100 260 80 80" stroke-dasharray="3 3"></path>
+    <path d="M 240 100 Q 280 180 320 240"></path>
+  </g>
+
+  
+  <g>
+    
+    <circle cx="80" cy="80" r="18" fill="#0E0F0B"></circle>
+    <text x="80" y="84" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="10" fill="#D4FF3F" font-weight="600">01</text>
+
+    
+    <circle cx="240" cy="100" r="22" fill="#D4FF3F" stroke="#0E0F0B" stroke-width="1.5"></circle>
+    <text x="240" y="105" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;, monospace" font-size="11" fill="#0E0F0B" font-weight="600">AI</text>
+
+    
+    <circle cx="400" cy="120" r="14" fill="#F6F3EC" stroke="#0E0F0B" stroke-width="1.5"></circle>
+
+    
+    <circle cx="160" cy="220" r="12" fill="#F6F3EC" stroke="#0E0F0B" stroke-width="1.5"></circle>
+
+    
+    <circle cx="320" cy="240" r="16" fill="#0E0F0B"></circle>
+    <circle cx="320" cy="240" r="5" fill="#D4FF3F"></circle>
+
+    
+    <circle cx="120" cy="140" r="3" fill="#0E0F0B"></circle>
+    <circle cx="280" cy="170" r="3" fill="#0E0F0B"></circle>
+    <circle cx="360" cy="180" r="3" fill="#0E0F0B"></circle>
+  </g>
+
+  
+  <g font-family="&#39;JetBrains Mono&#39;, monospace" font-size="9" fill="#3A3B34" letter-spacing="0.05em" text-transform="uppercase">
+    <text x="104" y="82">FOUNDATIONS</text>
+    <text x="268" y="103">→ CURRENT</text>
+    <text x="418" y="122">GOAL</text>
+    <text x="180" y="224">DETOUR</text>
+    <text x="340" y="244">PROJECT</text>
+  </g>
+
+  
+  <g stroke="#C8553D" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M 370 60 Q 330 70 266 92" fill="none"></path>
+    <path d="M 272 88 L 266 92 L 272 98" fill="none"></path>
+  </g>
+  <text x="378" y="56" font-family="&#39;Instrument Serif&#39;, serif" font-size="14" fill="#C8553D" font-style="italic">you are here</text>
+</svg>

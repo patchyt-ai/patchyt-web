@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  
+  <g stroke="#C8553D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <ellipse cx="80" cy="80" rx="50" ry="30" transform="rotate(-4 80 80)"></ellipse>
+    
+    <path d="M 200 60 Q 260 70 320 90"></path>
+    <path d="M 308 82 L 320 90 L 310 100"></path>
+    
+    <path d="M 50 180 Q 80 175 120 180 T 200 180"></path>
+    
+    <path d="M 260 170 L 280 190 L 320 150"></path>
+    
+    <g transform="translate(80 300)">
+      <path d="M 0 -20 L 0 20 M -20 0 L 20 0 M -14 -14 L 14 14 M -14 14 L 14 -14"></path>
+    </g>
+    
+    <path d="M 220 280 L 210 280 L 210 340 L 220 340"></path>
+    <path d="M 340 280 L 350 280 L 350 340 L 340 340"></path>
+  </g>
+</svg>
